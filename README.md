@@ -6,7 +6,7 @@ Dette er et enkelt REST API laget i C# med ASP.NET Core.
 
 API-et lar oss registrere og hente fiskeplasser med navn, ID og GPS-koordinater.
 
-Prosjektet er laget som en skoleoppgave for å lære hvordan REST API fungerer, hvordan jeg bruker Controllers, og hvordan en sender og mottar data gjennom HTTP.
+Prosjektet er laget som en skoleoppgave for å lære hvordan REST API fungerer, hvordan å bruke Controllers, og hvordan en sender og mottar data gjennom HTTP.
 
 ## Opprettelse av prosjektet
 
