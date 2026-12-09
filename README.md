@@ -129,38 +129,6 @@ Databasen og fiskeplassene lagres lokalt og følger ikke automatisk med GitHub-r
 
 Vi har testet at fiskeplassene fortsatt eksisterer etter at API-et er stoppet og startet på nytt.
 
-### Sette opp databasen
-
-For å kjøre prosjektet med SQL må du ha en lokal SQL Server-instans tilgjengelig.
-
-Vi brukte `localhost` og Windows Authentication.
-
-Tilkoblingsinformasjonen ligger i `appsettings.json`:
-
-```json
-"ConnectionStrings": {
-  "FishingSpotDb": "Server=localhost;Database=FishingSpotApiDb;Trusted_Connection=True;TrustServerCertificate=True;"
-}
-```
-
-Denne tilkoblingen er ment for lokal utvikling.
-
-**Kommandoer for å sette opp databasen:**
-
-```bash
-dotnet restore
-dotnet tool restore
-dotnet dotnet-ef database update
-```
-
-- `dotnet restore` – Henter pakkene prosjektet trenger.
-- `dotnet tool restore` – Installerer EF Core-verktøyet vi bruker til migrasjoner.
-- `dotnet dotnet-ef database update` – Oppretter databasen og kjører migrasjonene.
-
-Når dette er gjort, kan vi starte API-et med `dotnet run`.
-
-Selve databasen og fiskeplassene ligger lokalt og følger ikke automatisk med GitHub-repoet. Ved oppsett på en ny PC må databasen opprettes og fiskeplasser legges inn på nytt.
-
 ## Kjøre prosjektet
 
 Prosjektet krever .NET 10.
